@@ -10,8 +10,8 @@
 
 | 路线 | 怎么做 | 状态 |
 |---|---|---|
-| **纯代码** | three.js / Canvas / WebGL 逐帧绘制，配乐和音效用 numpy 合成。**零外部素材**，`git clone` 后重渲能得到一模一样的片子 | 已有作品 |
-| **Blender 渲染** | 智能体驱动 Blender 做建模、材质、动画，bpy 脚本可复现，再合成音轨 | 陆续加入 |
+| **纯代码** | three.js / Canvas / WebGL 逐帧绘制，配乐和音效用 numpy 合成。**零外部素材**，`git clone` 后重渲能得到一模一样的片子 | 已有作品（001） |
+| **Blender 渲染** | 智能体驱动 Blender 做建模、材质、动画，bpy 脚本可复现，再合成音轨 | 已有作品（002） |
 
 ---
 
@@ -20,8 +20,10 @@
 | # | 作品 | 规格 | 技术路线 | 源码 | 成片 |
 |---|---|---|---|---|---|
 | 001 | 《柔性压力传感器原理》 | 60 秒 · 1920×1080 · 60 fps | 纯代码：three.js r170 + Canvas 2D + numpy 合成音轨 | [films/001-flex-pressure-sensor](films/001-flex-pressure-sensor/) | [B 站](https://www.bilibili.com/video/BV1EkCez9EmN/) · [抖音](https://www.douyin.com/video/7717142665750016229) · [mp4](https://github.com/0305238022rr-cpu/ai-motion-videos/releases/tag/v1.0.0-flex-pressure-sensor) |
+| 002 | 《有机-无机杂化闪烁体玻璃（含室温磷光）》 | 79 秒 · 1920×1080 · 24 fps | Blender 4.2 Cycles 程序化建场 + PangoCairo 2D 图表 | [films/002-scintillator-glass](films/002-scintillator-glass/) | [mp4](https://github.com/0305238022rr-cpu/ai-motion-videos/releases/tag/v1.0.0-scintillator-glass) |
 
 [![《柔性压力传感器原理》分镜](films/001-flex-pressure-sensor/docs/storyboard.jpg)](films/001-flex-pressure-sensor/docs/preview.jpg)
+[![《有机-无机杂化闪烁体玻璃》分镜](films/002-scintillator-glass/docs/storyboard.jpg)](films/002-scintillator-glass/docs/preview.jpg)
 
 ---
 
@@ -59,16 +61,26 @@ ai-motion-videos/
 ├─ AGENTS.md                        新增作品必须遵守的目录 / 发布约定
 ├─ LICENSE                          默认 MIT；各作品可另行声明
 └─ films/
-   └─ 001-flex-pressure-sensor/     《柔性压力传感器原理》
-      ├─ README.md                  这一部讲什么、时间表、改哪里
-      ├─ AGENTS.md                  装环境、验证、渲染（给 AI 助手）
-      ├─ web/ three.js + Canvas 逐帧绘制
-      ├─ tools/ 渲染、音频合成、封面、参考帧比对
-      ├─ audio/mix.wav
-      ├─ 参考帧/                    从交付成片截的帧，用来校验环境
+   ├─ 001-flex-pressure-sensor/     《柔性压力传感器原理》
+   │  ├─ README.md                  这一部讲什么、时间表、改哪里
+   │  ├─ AGENTS.md                  装环境、验证、渲染（给 AI 助手）
+   │  ├─ web/ three.js + Canvas 逐帧绘制
+   │  ├─ tools/ 渲染、音频合成、封面、参考帧比对
+   │  ├─ audio/mix.wav
+   │  ├─ 参考帧/                    从交付成片截的帧，用来校验环境
+   │  ├─ docs/                      预览图、分镜
+   │  ├─ LICENSES/                  第三方素材许可证
+   │  └─ LICENSE
+   └─ 002-scintillator-glass/       《有机-无机杂化闪烁体玻璃》
+      ├─ README.md
+      ├─ AGENTS.md
+      ├─ requirements.txt           2D 渲染依赖
+      ├─ scripts/                   Blender 建场 · PangoCairo 2D · 剪辑混音
+      ├─ data/timeline_config.json  79 秒版分镜表（每镜秒数/帧数）
+      ├─ subtitles/                 配音版时间轴字幕
+      ├─ assets/                    片头片尾背景
       ├─ docs/                      预览图、分镜
-      ├─ LICENSES/                  第三方素材许可证
-      └─ LICENSE
+      └─ LICENSES/
 ```
 
 ## 加一部新作品的约定

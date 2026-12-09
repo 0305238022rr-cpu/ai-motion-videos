@@ -8,6 +8,7 @@ out/
 
 # 本地中间产物
 audio/events.json
+films/002-scintillator-glass/build/
 
 # 成片 / 工程文件 / 资产包：一律走 Releases，不进 Git
 # （万一确实需要提交小体积预览 mp4，用 git add -f 显式放行）

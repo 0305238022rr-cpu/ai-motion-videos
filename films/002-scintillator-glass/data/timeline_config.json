@@ -1,0 +1,108 @@
+{
+  "note": "79 秒视觉剪辑版的分镜表。时长由 14 个镜头片段反推，24fps。配音版按人声朗读节奏把部分镜头拉长到 123.79 秒，另见 README。",
+  "fps": 24,
+  "width": 1920,
+  "height": 1080,
+  "total_frames": 1898,
+  "total_seconds": 79.083,
+  "shots": [
+    {
+      "id": "OP",
+      "clip": "01_opening",
+      "start": 0.0,
+      "seconds": 5.5,
+      "frames_24": 132
+    },
+    {
+      "id": "P1S1",
+      "clip": "02_p1_shot1_3d",
+      "start": 5.5,
+      "seconds": 10.0,
+      "frames_24": 240
+    },
+    {
+      "id": "P1S2",
+      "clip": "03_p1_shot2_principle_2d",
+      "start": 15.5,
+      "seconds": 8.0,
+      "frames_24": 192
+    },
+    {
+      "id": "P1S3",
+      "clip": "04_p1_shot3a_comparison_2d",
+      "start": 23.5,
+      "seconds": 3.0,
+      "frames_24": 72
+    },
+    {
+      "id": "S03",
+      "clip": "05_s03_crystal_vs_glass_2d",
+      "start": 26.5,
+      "seconds": 4.0,
+      "frames_24": 96
+    },
+    {
+      "id": "S04",
+      "clip": "06_s04_melt_quench_3d",
+      "start": 30.5,
+      "seconds": 5.375,
+      "frames_24": 129
+    },
+    {
+      "id": "S05",
+      "clip": "07_s05_uv_on_fluo_3d",
+      "start": 35.875,
+      "seconds": 5.0,
+      "frames_24": 120
+    },
+    {
+      "id": "S06",
+      "clip": "08_s06_pl_spectrum_2d",
+      "start": 40.875,
+      "seconds": 4.0,
+      "frames_24": 96
+    },
+    {
+      "id": "S07",
+      "clip": "09_s07_uv_off_rtp_3d",
+      "start": 44.875,
+      "seconds": 5.0,
+      "frames_24": 120
+    },
+    {
+      "id": "S08",
+      "clip": "10_s08_rtp_decay_2d",
+      "start": 49.875,
+      "seconds": 4.0,
+      "frames_24": 96
+    },
+    {
+      "id": "S09",
+      "clip": "11_s09_hbond_macro_3d",
+      "start": 53.875,
+      "seconds": 8.0,
+      "frames_24": 192
+    },
+    {
+      "id": "S10",
+      "clip": "12_s10_jablonski_hbond_2d",
+      "start": 61.875,
+      "seconds": 6.5,
+      "frames_24": 156
+    },
+    {
+      "id": "S11",
+      "clip": "13_s11_finale_rtp_3d",
+      "start": 68.375,
+      "seconds": 4.208,
+      "frames_24": 101
+    },
+    {
+      "id": "ENDING",
+      "clip": "14_ending_refs",
+      "start": 72.583,
+      "seconds": 6.5,
+      "frames_24": 156
+    }
+  ]
+}

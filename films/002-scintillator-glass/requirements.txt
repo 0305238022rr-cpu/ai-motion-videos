@@ -1,0 +1,17 @@
+# 2D 渲染与剪辑混音依赖（3D 建场用 Blender 自带的 Python，不需要装这些）
+#
+# 系统的 pango / cairo 开发库也要先装好，PyGObject 靠它们编译：
+#   Ubuntu/Debian: sudo apt install libpango1.0-dev libcairo2-dev pkg-config python3-dev libgirepository1.0-dev
+#   macOS:         brew install pango cairo gobject-introspection
+#   Windows:       建议用 MSYS2 的 pacman 装 mingw-w64-x86_64-py3-gobject / -py3-cairo，
+#                  直接用 pip 装 PyGObject 在 Windows 上基本装不上
+#
+# 版本是"能跑"的下限，不是实测锁定版本（实测环境已丢失，见 README「复现状态」）。
+
+pycairo>=1.20
+PyGObject>=3.42
+Pillow>=9.0
+numpy>=1.23
+
+# 另外需要系统里的 ffmpeg（>= 4.4，带 libx264 和 aac）：
+#   Windows: winget install Gyan.FFmpeg    macOS: brew install ffmpeg    Linux: apt install ffmpeg
