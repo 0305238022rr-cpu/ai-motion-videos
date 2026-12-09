@@ -8,7 +8,7 @@
 
 [![分镜预览](docs/storyboard.jpg)](docs/preview.jpg)
 
-> 🎬 **成片视频（B 站）**：【你的视频链接】
+> 🎬 **成片**：[B 站](https://www.bilibili.com/video/BV1EkCez9EmN/) · [抖音](https://www.douyin.com/video/7717142665750016229) · [mp4 原片（Releases，1080p60）](https://github.com/0305238022rr-cpu/ai-motion-videos/releases/tag/v1.0.0-flex-pressure-sensor)
 
 ---
 
@@ -17,7 +17,7 @@
 | 我想…… | 怎么做 |
 |---|---|
 | **只要源码，不装任何东西** | 在[仓库首页](https://github.com/0305238022rr-cpu/ai-motion-videos)右上角点绿色 **`Code`** → **`Download ZIP`**，解压后进 `films/001-flex-pressure-sensor/`，这一层就是完整项目 |
-| **想看成片** | 上面的 B 站链接 |
+| **想看成片** | 上面的 B 站 / 抖音链接；要原片就去 Releases 下 mp4（H.264 1080p60，45 MB） |
 | **想跑起来、自己渲染一遍** | 见下面「三步跑起来」 |
 | **想改字幕、改数据、换颜色** | 见「常见修改」表，改对应的一两个变量即可 |
 | **想做成自己的科普视频** | 整套代码就是模板：换掉 `film.js` 里的文字和曲线即可，许可见文末 |

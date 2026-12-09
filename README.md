@@ -19,7 +19,7 @@
 
 | # | 作品 | 规格 | 技术路线 | 源码 | 成片 |
 |---|---|---|---|---|---|
-| 001 | 《柔性压力传感器原理》 | 60 秒 · 1920×1080 · 60 fps | 纯代码：three.js r170 + Canvas 2D + numpy 合成音轨 | [films/001-flex-pressure-sensor](films/001-flex-pressure-sensor/) | [B 站](https://www.bilibili.com/video/BV1EkCez9EmN/) · [抖音](https://www.douyin.com/video/7717142665750016229) |
+| 001 | 《柔性压力传感器原理》 | 60 秒 · 1920×1080 · 60 fps | 纯代码：three.js r170 + Canvas 2D + numpy 合成音轨 | [films/001-flex-pressure-sensor](films/001-flex-pressure-sensor/) | [B 站](https://www.bilibili.com/video/BV1EkCez9EmN/) · [抖音](https://www.douyin.com/video/7717142665750016229) · [mp4](https://github.com/0305238022rr-cpu/ai-motion-videos/releases/tag/v1.0.0-flex-pressure-sensor) |
 
 [![《柔性压力传感器原理》分镜](films/001-flex-pressure-sensor/docs/storyboard.jpg)](films/001-flex-pressure-sensor/docs/preview.jpg)
 
@@ -30,9 +30,14 @@
 | 我想…… | 怎么做 |
 |---|---|
 | **只下载源码，不装任何东西** | 本页右上角绿色 **`Code`** 按钮 → **`Download ZIP`** |
+| **直接要成片 mp4 文件** | **[Releases](https://github.com/0305238022rr-cpu/ai-motion-videos/releases)** 里下载（1080p60 原片，不是从视频网站扒的压缩版） |
 | **跑某一部片子** | 见下面「三行跑起来」 |
-| **只要成片视频** | 见作品表里的 B 站 / 抖音链接 |
+| **先在手机上看一遍** | 见作品表里的 B 站 / 抖音链接 |
 | **拿这套代码做自己的视频** | `films/` 下每部都是完整模板，许可见文末 |
+
+> 为什么成片放在 Releases 而不是直接塞进仓库：`.mp4` 一旦 `git push` 进去就永久留在提交历史里，
+> 之后删掉文件也降不下仓库体积，每个人 `git clone` 都要多下几十 MB。Releases 是独立存储，
+> 不占仓库体积，想换版本随时删。
 
 ### 三行跑起来（以 001 为例）
 
