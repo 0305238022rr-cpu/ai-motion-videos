@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<title>柔性压力传感器原理 · 60 秒</title>
+<style>
+  /* 字体文件都在 web/fonts（已按常用汉字裁剪），渲染时不依赖电脑里装没装这些字体 */
+  @font-face { font-family: "Noto Sans CJK SC"; src: url(fonts/NotoSansCJKsc-Medium.otf) format("opentype"); font-weight: 500; }
+  @font-face { font-family: "Noto Sans CJK SC"; src: url(fonts/NotoSansCJKsc-Bold.otf) format("opentype"); font-weight: 700; }
+  @font-face { font-family: "Noto Sans CJK SC"; src: url(fonts/NotoSansCJKsc-Black.otf) format("opentype"); font-weight: 900; }
+  @font-face { font-family: "Noto Serif CJK SC"; src: url(fonts/NotoSerifCJKsc-Bold.otf) format("opentype"); font-weight: 700; }
+  @font-face { font-family: "DejaVu Sans Mono"; src: url(fonts/DejaVuSansMono.ttf) format("truetype"); font-weight: 400; }
+  @font-face { font-family: "DejaVu Sans Mono"; src: url(fonts/DejaVuSansMono-Bold.ttf) format("truetype"); font-weight: 700; }
+  html, body { margin: 0; background: #000; overflow: hidden; }
+  canvas { display: block; }
+  /* 浏览器预览模式（网址带 ?preview）：画面缩放到窗口大小，下面一条进度条 */
+  body.preview { overflow: auto; color: #ccd; font: 14px "Noto Sans CJK SC", sans-serif; }
+  body.preview canvas { width: 100%; height: auto; max-height: calc(100vh - 56px); object-fit: contain; }
+  #bar { display: none; align-items: center; gap: 12px; padding: 10px 14px; }
+  body.preview #bar { display: flex; }
+  #bar input[type=range] { flex: 1; }
+  #bar button { min-width: 64px; }
+  #time { font-family: "DejaVu Sans Mono", monospace; min-width: 120px; }
+</style>
+<script type="importmap">{"imports":{"three":"./lib/three.module.js","three/addons/":"./lib/addons/"}}</script>
+</head><body>
+<canvas id="out" width="1920" height="1080"></canvas>
+<div id="bar">
+  <button id="play">播放</button>
+  <input id="seek" type="range" min="0" max="59.983" step="0.016667" value="0">
+  <span id="time">0.00 秒</span>
+  <label><input id="snd" type="checkbox" checked> 声音</label>
+</div>
+<script type="module" src="film.js"></script>
+<script type="module">
+  // 浏览器预览：拖进度条看任意一帧；空格播放 / 暂停；← → 走一帧，按住 Shift 走一秒
+  const q = new URLSearchParams(location.search);
+  if (q.has('preview')) {
+    document.body.classList.add('preview');
+    while (!window.ready) await new Promise(r => setTimeout(r, 50));
+    await window.ready;
+    const seek = document.getElementById('seek'), time = document.getElementById('time'), btn = document.getElementById('play'), snd = document.getElementById('snd');
+    const audio = new Audio('../audio/mix.wav');
+    let t = parseFloat(q.get('t') || '0'), playing = false, t0 = 0, w0 = 0;
+    const show = () => { window.renderFrame(Math.min(t, 59.983)); seek.value = t; time.textContent = t.toFixed(2) + ' 秒'; };
+    const stop = () => { playing = false; btn.textContent = '播放'; audio.pause(); };
+    const loop = () => { if (!playing) return; t = snd.checked ? audio.currentTime : w0 + (performance.now() - t0) / 1000; if (t >= 59.98) { t = 59.983; stop(); } show(); requestAnimationFrame(loop); };
+    const start = () => { playing = true; btn.textContent = '暂停'; w0 = t; t0 = performance.now(); if (snd.checked) { audio.currentTime = t; audio.play().catch(() => {}); } requestAnimationFrame(loop); };
+    btn.onclick = () => playing ? stop() : start();
+    seek.oninput = () => { stop(); t = parseFloat(seek.value); show(); };
+    addEventListener('keydown', e => {
+      if (e.code === 'Space') { e.preventDefault(); playing ? stop() : start(); }
+      if (e.code === 'ArrowRight' || e.code === 'ArrowLeft') { e.preventDefault(); stop(); t = Math.max(0, Math.min(59.983, t + (e.code === 'ArrowRight' ? 1 : -1) * (e.shiftKey ? 1 : 1 / 60))); show(); }
+    });
+    show();
+  }
+</script>
+</body></html>

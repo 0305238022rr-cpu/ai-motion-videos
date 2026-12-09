@@ -1,0 +1,19 @@
+{
+  "name": "flexible-pressure-sensor-film",
+  "version": "4.0.0",
+  "private": true,
+  "description": "柔性压力传感器原理 · 60 秒科普动画（画面和声音都由代码生成）",
+  "scripts": {
+    "check": "node tools/check_env.js",
+    "preview": "node tools/render.js preview",
+    "still": "node tools/render.js still",
+    "film": "node tools/render.js film",
+    "cover": "node tools/cover.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "playwright": "1.63.0"
+  }
+}

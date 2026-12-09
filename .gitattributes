@@ -1,0 +1,15 @@
+# 统一换行符：仓库里一律存 LF，Windows 检出时由 Git 自行处理
+* text=auto eol=lf
+
+# 二进制文件，不做任何转换
+*.wav   binary
+*.otf   binary
+*.ttf   binary
+*.jpg   binary
+*.jpeg  binary
+*.png   binary
+*.mp4   binary
+*.zip   binary
+
+# 许可证与文档保持原样
+LICENSES/* -text

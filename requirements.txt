@@ -1,0 +1,5 @@
+# 只有改声音（tools/audio.py）、重做封面（tools/cover_compose.py）、对比参考帧（tools/compare_ref.py）时需要
+# 制作时用的版本：Python 3.13.18、numpy 2.5.3、scipy 1.18.1、Pillow 13.0.0
+numpy>=1.24
+scipy>=1.10
+Pillow>=10.0
