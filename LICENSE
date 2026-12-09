@@ -22,7 +22,10 @@ SOFTWARE.
 
 ---
 
-第三方素材不适用本许可，各自遵循 LICENSES/ 目录下的许可证：
-- three.js r170 —— MIT（LICENSES/three.js-MIT.txt）
-- Noto Sans CJK SC / Noto Serif CJK SC —— SIL Open Font License 1.1（LICENSES/Noto-CJK-OFL.txt）
-- DejaVu Sans Mono —— Bitstream Vera License（LICENSES/DejaVu.txt）
+适用范围
+
+- 本许可覆盖本仓库的原创内容：源码、脚本、README 等文档、图表与合成音频。
+- `films/` 下的每一部作品默认同样适用本许可。
+- 若某部作品目录下另有 `LICENSE`，以该文件为准（例如作品使用了授权不同的第三方资产）。
+- 第三方素材（three.js、字体、模型、贴图等）不适用本许可，各自遵循所在作品目录下
+  `LICENSES/` 中的许可证全文。

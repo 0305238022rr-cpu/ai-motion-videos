@@ -3,12 +3,23 @@
 
 # 二进制文件，不做任何转换
 *.wav   binary
+*.mp3   binary
 *.otf   binary
 *.ttf   binary
+*.woff  binary
+*.woff2 binary
 *.jpg   binary
 *.jpeg  binary
 *.png   binary
+*.webp  binary
+*.exr   binary
+*.hdr   binary
+*.blend binary
+*.fbx   binary
+*.glb   binary
+*.gltf  binary
 *.mp4   binary
+*.mov   binary
 *.zip   binary
 
 # 许可证与文档保持原样
