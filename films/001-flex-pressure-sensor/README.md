@@ -16,7 +16,7 @@
 
 | 我想…… | 怎么做 |
 |---|---|
-| **只要源码，不装任何东西** | 本页右上角绿色 **`Code`** 按钮 → **`Download ZIP`**，解压即得全部文件 |
+| **只要源码，不装任何东西** | 在[仓库首页](https://github.com/0305238022rr-cpu/ai-motion-videos)右上角点绿色 **`Code`** → **`Download ZIP`**，解压后进 `films/001-flex-pressure-sensor/`，这一层就是完整项目 |
 | **想看成片** | 上面的 B 站链接 |
 | **想跑起来、自己渲染一遍** | 见下面「三步跑起来」 |
 | **想改字幕、改数据、换颜色** | 见「常见修改」表，改对应的一两个变量即可 |
@@ -60,7 +60,7 @@ python3 tools/compare_ref.py
 ## 项目结构
 
 ```
-001-flex-pressure-sensor/   ← 这一层目录可以单独 Download ZIP 后直接运行
+001-flex-pressure-sensor/   ← 这一层就是完整项目，单独拷走也能跑
 ├─ AGENTS.md               安装、验证、渲染说明（给 AI 助手看）
 ├─ README.md               本文件
 ├─ package.json            Node 依赖（playwright 1.63.0）和快捷命令

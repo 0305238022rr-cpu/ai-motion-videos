@@ -27,7 +27,7 @@ ai-motion-videos/
 硬规则：
 
 - **根目录只放这两类东西**：合集级文档（README / AGENTS / LICENSE / .gitignore / .gitattributes）和 `films/`。不要在根目录新建 `web/`、`tools/` 这类作品级目录。
-- 一部作品必须能**单独 `Download ZIP` 这一层目录就跑起来**，不能依赖仓库里别处的文件。
+- 一部作品必须能**单独拷贝 / 下载这一层目录就跑起来**，不能依赖仓库里别处的文件。
 
 ## 2. 命名
 

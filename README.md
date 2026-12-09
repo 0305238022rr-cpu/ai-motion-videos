@@ -2,6 +2,8 @@
 
 **用 AI 智能体从零做出来的动效 / 科普视频，源码全部开放。**
 
+> ▶ 观看成片：[B 站](https://www.bilibili.com/video/BV1EkCez9EmN/) · [抖音](https://www.douyin.com/video/7717142665750016229)
+
 这个仓库收集我自己用 Claude、DeepSeek、Gemini 等智能体做出来的动效视频。共同点是：**每一帧画面、每一条音频都是代码跑出来的** —— 没有剪辑软件里拖的时间轴，也没有下载来的素材。
 
 两条技术路线：
@@ -17,7 +19,7 @@
 
 | # | 作品 | 规格 | 技术路线 | 源码 | 成片 |
 |---|---|---|---|---|---|
-| 001 | 《柔性压力传感器原理》 | 60 秒 · 1920×1080 · 60 fps | 纯代码：three.js r170 + Canvas 2D + numpy 合成音轨 | [films/001-flex-pressure-sensor](films/001-flex-pressure-sensor/) | B 站【你的视频链接】 |
+| 001 | 《柔性压力传感器原理》 | 60 秒 · 1920×1080 · 60 fps | 纯代码：three.js r170 + Canvas 2D + numpy 合成音轨 | [films/001-flex-pressure-sensor](films/001-flex-pressure-sensor/) | [B 站](https://www.bilibili.com/video/BV1EkCez9EmN/) · [抖音](https://www.douyin.com/video/7717142665750016229) |
 
 [![《柔性压力传感器原理》分镜](films/001-flex-pressure-sensor/docs/storyboard.jpg)](films/001-flex-pressure-sensor/docs/preview.jpg)
 
@@ -29,7 +31,7 @@
 |---|---|
 | **只下载源码，不装任何东西** | 本页右上角绿色 **`Code`** 按钮 → **`Download ZIP`** |
 | **跑某一部片子** | 见下面「三行跑起来」 |
-| **只要成片视频** | 见作品表里的 B 站链接 |
+| **只要成片视频** | 见作品表里的 B 站 / 抖音链接 |
 | **拿这套代码做自己的视频** | `films/` 下每部都是完整模板，许可见文末 |
 
 ### 三行跑起来（以 001 为例）
