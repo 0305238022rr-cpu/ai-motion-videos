@@ -22,10 +22,12 @@
 | 001 | 《柔性压力传感器原理》 | 60 秒 · 1920×1080 · 60 fps | 纯代码：three.js r170 + Canvas 2D + numpy 合成音轨 | [films/001-flex-pressure-sensor](films/001-flex-pressure-sensor/) | [B 站](https://www.bilibili.com/video/BV1EkCez9EmN/) · [抖音](https://www.douyin.com/video/7717142665750016229) · [mp4](https://github.com/0305238022rr-cpu/ai-motion-videos/releases/tag/v1.0.0-flex-pressure-sensor) |
 | 002 | 《有机-无机杂化闪烁体玻璃（含室温磷光）》 | 79 秒 · 1920×1080 · 24 fps | Blender 4.2 Cycles 程序化建场 + PangoCairo 2D 图表 | [films/002-scintillator-glass](films/002-scintillator-glass/) | [mp4](https://github.com/0305238022rr-cpu/ai-motion-videos/releases/tag/v1.0.0-scintillator-glass) |
 | 003 | 《MEMS 加速度计原理》 | 60 秒 · 1920×1080 · 60 fps | 纯代码：three.js r170 + Canvas 2D + numpy 合成音轨 | [films/003-mems-accelerometer](films/003-mems-accelerometer/) | [mp4](https://github.com/0305238022rr-cpu/ai-motion-videos/releases/tag/v1.0.0-mems-accelerometer) |
+| 004 | 《MEMS 陀螺仪原理》 | 60 秒 · 1920×1080 · 60 fps | 纯代码：three.js r170（单光源 · 金属质感）+ Canvas 2D + numpy/scipy 合成音轨 | [films/004-mems-gyroscope](films/004-mems-gyroscope/) | [mp4](https://github.com/0305238022rr-cpu/ai-motion-videos/releases/tag/v1.0.0-mems-gyroscope) |
 
 [![《柔性压力传感器原理》分镜](films/001-flex-pressure-sensor/docs/storyboard.jpg)](films/001-flex-pressure-sensor/docs/preview.jpg)
 [![《有机-无机杂化闪烁体玻璃》分镜](films/002-scintillator-glass/docs/storyboard.jpg)](films/002-scintillator-glass/docs/preview.jpg)
 [![《MEMS 加速度计原理》分镜](films/003-mems-accelerometer/docs/storyboard.jpg)](films/003-mems-accelerometer/docs/preview.jpg)
+[![《MEMS 陀螺仪原理》分镜](films/004-mems-gyroscope/docs/storyboard.jpg)](films/004-mems-gyroscope/docs/preview.jpg)
 
 ---
 
@@ -83,7 +85,16 @@ ai-motion-videos/
    │  ├─ assets/                    片头片尾背景
    │  ├─ docs/                      预览图、分镜
    │  └─ LICENSES/
-   └─ 003-mems-accelerometer/       《MEMS 加速度计原理》
+   ├─ 003-mems-accelerometer/       《MEMS 加速度计原理》
+   │  ├─ README.md
+   │  ├─ AGENTS.md
+   │  ├─ web/                       three.js 场景（src/models、src/shots）+ Canvas 逐帧绘制
+   │  ├─ tools/                     渲染、音频合成、封面、参考帧比对、字体覆盖检查
+   │  ├─ audio/mix.wav
+   │  ├─ 参考帧/                    从交付成片截的 9 帧，用来校验环境
+   │  ├─ docs/                      预览图、分镜
+   │  └─ LICENSES/
+   └─ 004-mems-gyroscope/           《MEMS 陀螺仪原理》
       ├─ README.md
       ├─ AGENTS.md
       ├─ web/                       three.js 场景（src/models、src/shots）+ Canvas 逐帧绘制
